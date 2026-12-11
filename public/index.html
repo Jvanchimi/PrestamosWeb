@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrestamosWeb</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="login" class="login-contenedor">
+    <section class="tarjeta login-tarjeta" aria-labelledby="titulo-login">
+      <div class="marca">
+        <span class="marca-icono">P</span>
+        <div>
+          <p class="marca-nombre">PrestamosWeb</p>
+          <p class="marca-lema">Soluciones financieras digitales</p>
+        </div>
+      </div>
+      <h1 id="titulo-login">Iniciar sesión</h1>
+      <p class="texto-secundario">Ingresa tus credenciales para continuar.</p>
+      <form id="form-login" novalidate>
+        <label for="usuario">Usuario</label>
+        <input id="usuario" name="usuario" type="text" autocomplete="username">
+
+        <label for="contrasena">Contraseña</label>
+        <input id="contrasena" name="contrasena" type="password" autocomplete="current-password">
+
+        <p id="error-login" class="mensaje-error" role="alert" aria-live="polite"></p>
+        <button class="boton boton-principal" type="submit">Ingresar</button>
+      </form>
+    </section>
+  </main>
+
+  <section id="aplicacion" class="aplicacion oculto">
+    <header class="barra-superior">
+      <div class="marca marca-barra">
+        <span class="marca-icono">P</span>
+        <div>
+          <p class="marca-nombre">PrestamosWeb</p>
+          <p class="marca-lema">Préstamos sin sucursal física</p>
+        </div>
+      </div>
+      <nav class="pestanas" aria-label="Navegación principal">
+        <button id="tab-quienes" class="pestana activa" type="button" data-vista="quienes">Quiénes somos</button>
+        <button id="tab-solicitud" class="pestana" type="button" data-vista="solicitud">Solicitud de préstamo</button>
+        <button id="tab-cerrar" class="pestana" type="button">Cerrar sesión</button>
+      </nav>
+    </header>
+
+    <div class="contenido">
+      <section id="vista-quienes" class="vista">
+        <div class="encabezado-seccion">
+          <p class="etiqueta">Nuestra empresa</p>
+          <h1>Quiénes somos</h1>
+          <p>Atención financiera clara, ágil y disponible desde cualquier lugar.</p>
+        </div>
+        <div class="cuadricula-informacion">
+          <article class="tarjeta informacion">
+            <h2>Misión</h2>
+            <p>Facilitar acceso responsable a préstamos de dinero mediante procesos digitales simples, seguros y transparentes para nuestros clientes.</p>
+          </article>
+          <article class="tarjeta informacion">
+            <h2>Visión</h2>
+            <p>Ser la empresa de préstamos digitales de referencia en Colombia, reconocida por su servicio cercano, su innovación y su compromiso con la estabilidad financiera.</p>
+          </article>
+        </div>
+        <button id="boton-video" class="boton boton-secundario" type="button">Ver video corporativo</button>
+      </section>
+
+      <section id="vista-solicitud" class="vista oculto">
+        <div class="encabezado-seccion">
+          <p class="etiqueta">Nueva solicitud</p>
+          <h1>Solicitud de préstamo</h1>
+          <p>Completa la información para evaluar el promedio de tus últimos tres salarios.</p>
+        </div>
+
+        <section class="tarjeta formulario-tarjeta">
+          <form id="form-prestamo" novalidate>
+            <div class="campo">
+              <label for="nombre">Primer nombre</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="given-name">
+            </div>
+
+            <div class="campo">
+              <label for="fecha-nacimiento">Fecha de nacimiento</label>
+              <input id="fecha-nacimiento" name="fechaNacimiento" type="date">
+            </div>
+
+            <div class="campo">
+              <label for="profesion">Profesión</label>
+              <input id="profesion" name="profesion" type="text">
+            </div>
+
+            <div class="campo">
+              <label for="salario-1">Primer salario</label>
+              <input id="salario-1" name="salario1" type="number" min="1" step="1" inputmode="numeric">
+            </div>
+
+            <div class="campo">
+              <label for="salario-2">Segundo salario</label>
+              <input id="salario-2" name="salario2" type="number" min="1" step="1" inputmode="numeric">
+            </div>
+
+            <div class="campo">
+              <label for="salario-3">Tercer salario</label>
+              <input id="salario-3" name="salario3" type="number" min="1" step="1" inputmode="numeric">
+            </div>
+
+            <p id="error-prestamo" class="mensaje-error" role="alert" aria-live="polite"></p>
+            <button class="boton boton-principal" type="submit">Guardar</button>
+          </form>
+        </section>
+
+        <section class="registro">
+          <h2>Clientes registrados</h2>
+          <p id="mensaje-vacio" class="texto-secundario">Aún no hay solicitudes registradas.</p>
+          <ul id="lista-clientes" class="lista-clientes" aria-live="polite"></ul>
+        </section>
+      </section>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

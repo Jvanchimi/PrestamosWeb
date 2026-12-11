@@ -1,0 +1,17 @@
+{
+  "name": "prestamos-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicación web de solicitudes de préstamo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0"
+  }
+}
